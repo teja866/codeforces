@@ -6,13 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 2 |
+| 3 | 3 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (1)
+- [greedy](#greedy) (1)
 - [implementation](#implementation) (1)
 
 ---
@@ -22,6 +23,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | Unrated | [Python 3](https://github.com/teja866/codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.py) |
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2266A | [Good Contest](https://codeforces.com/contest/2266/problem/A) | Unrated | [Python 3](https://github.com/teja866/codeforces/blob/HEAD/2266/A%20-%20Good%20Contest/solution.py) |
 
 ### implementation
 
